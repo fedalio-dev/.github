@@ -21,8 +21,8 @@ Fedalio is a small, focused software development team. Being small is a feature 
 ## Get in touch
 
 - **LinkedIn:** [Fedalio on LinkedIn](https://www.linkedin.com/company/fedalio/)
-- **Website:** _add your site here_
-- **Email:** _add your contact email here_
+- **Website:** fedalio.com
+- **Email:** hi@fedalio.com
 
 ---
 
