@@ -2,13 +2,13 @@
 
 > **Websites and Software built around you.**
 
-Fedalio designs and builds websites and software for businesses, tailored to fit exactly what you need. You buy the final product from us instead of paying hourly — so you're never committing to anything but the outcome.
+Fedalio designs and builds websites and software for businesses, tailored to fit exactly what you need. You buy the final product from us instead of paying hourly, so you're never committing to anything but the outcome.
 
 ## What we do
 
-- **Custom websites** — designed and built around your business, not a template
-- **Custom software** — tailored to fit exactly what you need, nothing you don't
-- **Fixed-price delivery** — you pay for the finished product, not the hours it took
+- **Custom websites** - designed and built around your business, not a template
+- **Custom software** - tailored to fit exactly what you need, nothing you don't
+- **Fixed-price delivery** - you pay for the finished product, not the hours it took
 
 ## Why Fedalio?
 
@@ -16,12 +16,12 @@ Most agencies bill by the hour, which means the longer a project takes, the more
 
 ## Who we are
 
-Fedalio is a small, focused software development team. Being small is a feature — the people you talk to are the people who build your product, and every project gets tailored attention rather than being passed down a chain.
+Fedalio is a small, focused software development team. Being small is a feature: the people you talk to are the people who build your product, and every project gets tailored attention rather than being passed down a chain.
 
 ## Get in touch
 
 - **LinkedIn:** [Fedalio on LinkedIn](https://www.linkedin.com/company/fedalio/)
-- **Website:** fedalio.com
+- **Website:** [fedalio.com](https://fedalio.com)
 - **Email:** queries@fedalio.com
 
 ---
