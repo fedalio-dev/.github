@@ -12,11 +12,11 @@ Fedalio designs and builds websites and software for businesses, tailored to fit
 
 ## Why Fedalio?
 
-Most agencies bill by the hour, which means the longer a project takes, the more you pay. We flip that model: we agree on what you need, we build it, and you buy the finished product. No hourly meter running, no open-ended commitment.
+Most agencies bill by the hour or the day, which means the longer a project takes, the more you pay. We flip that model: we agree on what you need, we build it, and you buy the finished product. No hourly meter running, no open-ended commitment.
 
 ## Who we are
 
-Fedalio is a small, focused software development team. Being small is a feature: the people you talk to are the people who build your product, and every project gets tailored attention rather than being passed down a chain.
+Fedalio is a small, focused software development team. Being small is a feature: the people you talk to are the people who build your new website or software, and every project gets tailored attention rather than being passed down a chain.
 
 ## Get in touch
 
